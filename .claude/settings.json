@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd wiki/NKH.wiki && git status:*)",
+      "Bash(cd wiki/NKH.wiki && git diff:*)",
+      "Bash(cd wiki/NKH.wiki && git log:*)",
+      "Bash(cd wiki/NKH.wiki && git add:*)",
+      "Bash(cd wiki/NKH.wiki && git commit *)",
+      "Bash(git -C wiki/NKH.wiki status:*)",
+      "Bash(git -C wiki/NKH.wiki diff:*)",
+      "Bash(git -C wiki/NKH.wiki log:*)",
+      "Bash(git -C wiki/NKH.wiki add:*)",
+      "Bash(git -C wiki/NKH.wiki commit *)",
+      "Bash(./scripts/kg/build-graph.sh)",
+      "Bash(./wiki/init-wiki.sh)",
+      "Bash(./wiki/init-wiki.sh *)",
+      "Bash(./wiki/agents/claude-code/setup.sh)",
+      "Bash(./wiki/agents/claude-code/setup.sh *)",
+      "Bash(.venv/bin/python *)",
+      "Bash(uv run python *)"
+    ]
+  }
+}
